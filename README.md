@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/f9928ec1-61c0-48ed-95da-0a09e83335ca
+
 <h1 align="center">ᚹ Vikings Barber Shop</h1>
 
 <p align="center">
@@ -43,15 +45,20 @@ O visual se inspira em livros de RPG nórdico: runas do Futhark Antigo, nomes do
 
 ## Telas
 
-<!-- Salve as capturas em docs/ e elas aparecem aqui. -->
+### Topo do site em ação
 
-| Topo do site | Serviços e preços |
-| --- | --- |
-| ![Topo do site](docs/topo.mkv) | ![Serviços](docs/servicos.png) |
+https://github.com/user-attachments/assets/f9928ec1-61c0-48ed-95da-0a09e83335ca
 
-| Agendamento | Painel do barbeiro |
+▶️ [Assistir ao vídeo do topo](VikingsBarberShop/docs/topo.mp4) (o arquivo fica em `VikingsBarberShop/docs/topo.mp4`)
+
+
+| Serviços e preços | Agendamento |
 | --- | --- |
-| ![Agendamento](docs/agendamento.png) | ![Painel](docs/painel.png) |
+| ![Serviços](VikingsBarberShop/docs/servicos.png) | ![Agendamento](VikingsBarberShop/docs/agendamento.png) |
+
+| Painel do barbeiro |
+| --- |
+| ![Painel](VikingsBarberShop/docs/painel.png) |
 
 ## Funcionalidades
 
@@ -179,9 +186,11 @@ Se a API estiver desligada, o site abre com conteúdo de exemplo e mostra um avi
 
 Essas são credenciais de demonstração. Para trocar, defina as variáveis de ambiente `ADMIN_USER` e `ADMIN_PASSWORD` antes de rodar a API.
 
-### 5. Vídeo do topo (opcional)
+### 5. Vídeo do topo
 
-Salve um vídeo em `frontend/public/videos/hero.mp4`, como um vídeo gratuito de barbearia do [Pexels](https://www.pexels.com/search/videos/barber/). Outra opção é colar o link de um `.mp4` no painel, em **Informações do site → Vídeo do topo**. Sem vídeo, o topo mostra a imagem de capa com o mesmo efeito.
+O vídeo do topo já vem no projeto, em `frontend/public/videos/hero.mp4` (MP4/H.264, sem áudio). A pasta `public` é a única que o Next.js entrega ao navegador, por isso o site usa esta cópia. A de `docs/topo.mp4` serve só para a demonstração neste README.
+
+Para trocar, substitua o arquivo mantendo o mesmo nome, ou cole outro endereço no painel em **Informações do site → Vídeo do topo**. Use MP4 com H.264: outros formatos, como MKV, não tocam em todos os navegadores.
 
 ### Variáveis de ambiente
 
@@ -248,6 +257,7 @@ As rotas com token exigem o cabeçalho `Authorization: Bearer <token>`.
 
 ```text
 vikings-barber-shop/
+├── docs/                              vídeo (topo.mp4) e capturas de tela do README
 ├── backend/                           API Spring Boot
 │   ├── pom.xml
 │   ├── data/                          banco SQLite (criado ao rodar, fora do Git)
@@ -280,7 +290,7 @@ vikings-barber-shop/
     ├── lib/                           cliente da API, tipos, formatação e runas
     └── public/
         ├── img/                       Yggdrasil e fotos da galeria
-        └── videos/                    vídeo do topo (hero.mp4)
+        └── videos/                    vídeo do topo (hero.mp4, já incluído)
 ```
 
 ## Próximos passos
