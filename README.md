@@ -1,5 +1,3 @@
-https://github.com/user-attachments/assets/f9928ec1-61c0-48ed-95da-0a09e83335ca
-
 <h1 align="center">ᚹ Vikings Barber Shop</h1>
 
 <p align="center">
@@ -47,7 +45,9 @@ O visual se inspira em livros de RPG nórdico: runas do Futhark Antigo, nomes do
 
 ### Topo do site em ação
 
-https://github.com/user-attachments/assets/f9928ec1-61c0-48ed-95da-0a09e83335ca
+https://github.com/user-attachments/assets/e97e4e48-d4b1-4961-bd77-6bfbd7fb8c39
+
+
 
 ▶️ [Assistir ao vídeo do topo](VikingsBarberShop/docs/topo.mp4) (o arquivo fica em `VikingsBarberShop/docs/topo.mp4`)
 
