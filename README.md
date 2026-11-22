@@ -47,11 +47,11 @@ O visual se inspira em livros de RPG nórdico: runas do Futhark Antigo, nomes do
 
 | Topo do site | Serviços e preços |
 | --- | --- |
-| ![Topo do site](docs/topo.mkv) | ![Serviços](docs/servicos.png) |
+| ![Topo do site](VikingsBarberShop/docs/topo.mkv) | ![Serviços](VikingsBarberShop/docs/servicos.png) |
 
 | Agendamento | Painel do barbeiro |
 | --- | --- |
-| ![Agendamento](docs/agendamento.png) | ![Painel](docs/painel.png) |
+| ![Agendamento](VikingsBarberShop/docs/agendamento.png) | ![Painel](VikingsBarberShop/docs/painel.png) |
 
 ## Funcionalidades
 
