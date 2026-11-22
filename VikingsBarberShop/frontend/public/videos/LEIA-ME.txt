@@ -1,0 +1,7 @@
+Coloque aqui o vídeo do topo do site com o nome hero.mp4.
+
+Sugestão: baixe um vídeo gratuito de barbearia em https://www.pexels.com/search/videos/barber/
+(licença Pexels: uso gratuito, inclusive comercial). Prefira 1920x1080, até ~10 MB, sem áudio.
+
+Também é possível usar um endereço externo: no painel /admin → Informações do site → "Vídeo do topo".
+Enquanto não houver vídeo, o site mostra a imagem de capa (poster) com o mesmo efeito de parallax.
