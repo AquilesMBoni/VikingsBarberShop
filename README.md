@@ -47,7 +47,7 @@ O visual se inspira em livros de RPG nórdico: runas do Futhark Antigo, nomes do
 
 | Topo do site | Serviços e preços |
 | --- | --- |
-| ![Topo do site](docs/topo.png) | ![Serviços](docs/servicos.png) |
+| ![Topo do site](docs/topo.mkv) | ![Serviços](docs/servicos.png) |
 
 | Agendamento | Painel do barbeiro |
 | --- | --- |
