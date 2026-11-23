@@ -310,8 +310,6 @@ vikings-barber-shop/
 
 ## Autor
 
-**Leandro Alves Miranda**
+**Aquiles Miranda Bonifácio**
 
-Desenvolvedor em transição de carreira, com foco em back-end Java e Inteligência Artificial.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leandro%20Alves%20Miranda-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leandro-alves-miranda-5a4101367)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aquiles%20Miranda%20Bonifácio-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aquilesmb)
