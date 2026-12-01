@@ -1,0 +1,4 @@
+# IDE e banco gerado ao rodar a API a partir da raiz
+.idea/
+*.iml
+/data/

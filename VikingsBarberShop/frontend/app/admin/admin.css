@@ -592,3 +592,25 @@
     align-items: flex-start;
   }
 }
+
+/* Dica de acesso no modo demonstração */
+.adm-demo {
+  margin: 4px 0 0;
+  padding: 10px 12px;
+  border: 1px dashed var(--latao);
+  border-radius: var(--raio);
+  color: var(--osso-2);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.adm-demo strong { color: var(--osso); }
+.adm-demo button {
+  margin-left: 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--latao-claro);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}

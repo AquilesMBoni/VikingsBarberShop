@@ -1,14 +1,9 @@
 import { api } from "@/lib/api";
+import { DEMO } from "@/lib/demo";
 import { pacotesFallback, servicosFallback, siteFallback } from "@/lib/fallback";
 import type { Pacote, Servico, SiteConfig } from "@/lib/types";
-import Agendamento from "@/components/Agendamento";
-import Cabecalho from "@/components/Cabecalho";
-import FundoYggdrasil from "@/components/FundoYggdrasil";
-import HeroYggdrasil from "@/components/HeroYggdrasil";
-import RunasNeon from "@/components/RunasNeon";
-import Pacotes from "@/components/Pacotes";
-import Servicos from "@/components/Servicos";
-import { BotaoWhatsApp, Contato, Depoimentos, Galeria, Rodape, Sobre } from "@/components/Secoes";
+import PaginaDemo from "@/components/PaginaDemo";
+import PaginaInicial from "@/components/PaginaInicial";
 
 // Sempre busca os dados na hora: o que o barbeiro muda no painel aparece no próximo acesso.
 export const dynamic = "force-dynamic";
@@ -27,37 +22,7 @@ async function carregar() {
 }
 
 export default async function Home() {
-  const { site, servicos, pacotes, offline } = await carregar();
-
-  return (
-    <>
-      {offline && (
-        <p className="aviso-offline" role="status">
-          API desligada: mostrando conteúdo de exemplo. Rode o backend no IntelliJ para ver os dados reais.
-        </p>
-      )}
-      <FundoYggdrasil />
-      <RunasNeon />
-      <Cabecalho nome={site.nomeBarbearia} />
-      <main>
-        <HeroYggdrasil
-          nome={site.nomeBarbearia}
-          titulo={site.heroTitulo}
-          subtitulo={site.heroSubtitulo}
-          slogan={site.slogan}
-          videoUrl={site.heroVideoUrl}
-          posterUrl={site.heroPosterUrl}
-        />
-        <Sobre site={site} />
-        <Servicos servicos={servicos} />
-        <Pacotes pacotes={pacotes} />
-        <Galeria />
-        <Depoimentos />
-        <Agendamento servicos={servicos} pacotes={pacotes} site={site} />
-        <Contato site={site} />
-      </main>
-      <Rodape site={site} />
-      <BotaoWhatsApp numero={site.whatsapp} />
-    </>
-  );
+  // Modo demonstração: não há API; a página lê os dados simulados no navegador (veja lib/demo.ts)
+  if (DEMO) return <PaginaDemo />;
+  return <PaginaInicial {...await carregar()} />;
 }

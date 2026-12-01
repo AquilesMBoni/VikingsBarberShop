@@ -7,8 +7,9 @@ export default function Marca({ tamanho = 34 }: { tamanho?: number }) {
       {[0, 60, 120, 180, 240, 300].map((a) => (
         <circle
           key={a}
-          cx={20 + 16.25 * Math.cos((a * Math.PI) / 180)}
-          cy={20 + 16.25 * Math.sin((a * Math.PI) / 180)}
+          // arredondado: servidor e navegador podem diferir na última casa e o React acusa erro de hidratação
+          cx={(20 + 16.25 * Math.cos((a * Math.PI) / 180)).toFixed(3)}
+          cy={(20 + 16.25 * Math.sin((a * Math.PI) / 180)).toFixed(3)}
           r="0.9"
           fill="currentColor"
         />
