@@ -1,4 +1,5 @@
 // Cliente da API Spring Boot, usado tanto no servidor do Next quanto no navegador.
+import { DEMO, DemoErro, demoApi } from "./demo";
 
 export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8080").replace(/\/$/, "");
 
@@ -17,6 +18,15 @@ export class ApiError extends Error {
 type Opcoes = Omit<RequestInit, "body"> & { body?: unknown; token?: string | null };
 
 export async function api<T>(caminho: string, { body, token, headers, ...resto }: Opcoes = {}): Promise<T> {
+  if (DEMO) {
+    // Modo demonstração: a "API" roda no navegador (veja lib/demo.ts)
+    try {
+      return await demoApi<T>(caminho, (resto.method ?? "GET").toUpperCase(), body as Record<string, unknown> | undefined, token);
+    } catch (e) {
+      if (e instanceof DemoErro) throw new ApiError(e.status, e.message, e.campos);
+      throw e;
+    }
+  }
   let resposta: Response;
   try {
     resposta = await fetch(`${API_URL}${caminho}`, {

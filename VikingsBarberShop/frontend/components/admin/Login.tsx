@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import Marca from "../Marca";
 import LetterFade from "../LetterFade";
+import { DEMO, DEMO_SENHA, DEMO_USUARIO } from "@/lib/demo";
 
 export default function Login({ onEntrar }: { onEntrar: (u: string, s: string) => Promise<void> }) {
   const [usuario, setUsuario] = useState("");
@@ -42,6 +43,17 @@ export default function Login({ onEntrar }: { onEntrar: (u: string, s: string) =
           onChange={(e) => setSenha(e.target.value)}
           required
         />
+
+        {DEMO && (
+          <p className="adm-demo">
+            Demo: usuário <strong>{DEMO_USUARIO}</strong>, senha <strong>{DEMO_SENHA}</strong>.{" "}
+            <button type="button" onClick={() => { setUsuario(DEMO_USUARIO); setSenha(DEMO_SENHA); }}>
+              Preencher
+            </button>
+            <br />
+            As alterações ficam só neste navegador.
+          </p>
+        )}
 
         {erro && (
           <p className="adm-erro" role="alert">

@@ -25,6 +25,10 @@ O visual se inspira em livros de RPG nórdico: runas do Futhark Antigo, nomes do
 
 > **Projeto de portfólio.** Nome da barbearia, endereço, telefone, WhatsApp e depoimentos são fictícios.
 
+<!-- Depois do deploy na Vercel, troque o comentário abaixo pelo link:
+<p align="center"><strong><a href="https://SEU-PROJETO.vercel.app">🔗 Ver demo online</a></strong> · painel em <code>/admin</code> (usuário <code>barbeiro</code>, senha <code>vikings123</code>)</p>
+-->
+
 ## Sumário
 
 - [Telas](#telas)
@@ -52,13 +56,23 @@ https://github.com/user-attachments/assets/e97e4e48-d4b1-4961-bd77-6bfbd7fb8c39
 ▶️ [Assistir ao vídeo do topo](VikingsBarberShop/docs/topo.mp4) (o arquivo fica em `VikingsBarberShop/docs/topo.mp4`)
 
 
-| Serviços e preços | Agendamento |
-| --- | --- |
-| ![Serviços](VikingsBarberShop/docs/servicos.png) | ![Agendamento](VikingsBarberShop/docs/agendamento.png) |
+<p align="center">
+  <img src="VikingsBarberShop/docs/img/01-hero.png" alt="Topo do site" width="900">
+</p>
 
-| Painel do barbeiro |
-| --- |
-| ![Painel](VikingsBarberShop/docs/painel.png) |
+| Pacotes promocionais | Agendamento com horários ocupados |
+| --- | --- |
+| ![Pacotes](VikingsBarberShop/docs/img/02-pacotes.png) | ![Agendamento](VikingsBarberShop/docs/img/03-agendamento.png) |
+
+| Painel: agendamentos | Painel: pacotes promocionais |
+| --- | --- |
+| ![Painel de agendamentos](VikingsBarberShop/docs/img/04-painel-agendamentos.png) | ![Painel de pacotes](VikingsBarberShop/docs/img/05-painel-pacotes.png) |
+
+<p align="center">
+  <img src="VikingsBarberShop/docs/img/06-mobile-hero.png" alt="Topo no celular" width="260">
+  &nbsp;&nbsp;
+  <img src="VikingsBarberShop/docs/img/07-mobile-servicos.png" alt="Serviços no celular" width="260">
+</p>
 
 ## Funcionalidades
 
@@ -178,6 +192,17 @@ npm run dev
 
 Se a API estiver desligada, o site abre com conteúdo de exemplo e mostra um aviso.
 
+### Modo demonstração (sem backend)
+
+Com `NEXT_PUBLIC_DEMO_MODE=true` no `.env.local`, o front funciona sozinho: as rotas da API são simuladas no navegador (`frontend/lib/demo.ts`), com as mesmas regras do Spring Boot (horários por dia, terça a sábado, conflito de horário e login do painel). Os dados ficam no `localStorage` de quem está testando, então o que se altera no painel aparece no site daquele navegador. Nada é enviado. É o modo usado na demo online.
+
+### Deploy da demo na Vercel
+
+1. Em [vercel.com/new](https://vercel.com/new), importe este repositório.
+2. Em **Root Directory**, escolha `VikingsBarberShop/frontend` (o framework Next.js é detectado sozinho).
+3. Em **Environment Variables**, adicione `NEXT_PUBLIC_DEMO_MODE` = `true`.
+4. Clique em **Deploy** e coloque o link gerado no topo deste README.
+
 ### 4. Acesso ao painel
 
 | Usuário | Senha |
@@ -200,6 +225,7 @@ Para trocar, substitua o arquivo mantendo o mesmo nome, ou cole outro endereço 
 | `ADMIN_PASSWORD` | backend | `vikings123` | Senha do painel |
 | `CORS_ORIGINS` | backend | `http://localhost:3000` | Endereços do front liberados (separados por vírgula) |
 | `NEXT_PUBLIC_API_URL` | frontend | `http://localhost:8080` | Endereço da API |
+| `NEXT_PUBLIC_DEMO_MODE` | frontend | `false` | `true` = roda sem backend, com agendamento e painel simulados no navegador |
 
 ## Documentação da API (Swagger)
 
@@ -299,7 +325,7 @@ vikings-barber-shop/
 - [ ] Upload do vídeo e das fotos da galeria pelo painel.
 - [ ] Testes automatizados com JUnit e MockMvc.
 - [ ] Confirmação automática do agendamento por WhatsApp.
-- [ ] Deploy (Render ou Railway para a API, Vercel para o front).
+- [ ] Deploy da API (Render ou Railway). O front já tem modo demonstração para a Vercel.
 
 ## Créditos
 

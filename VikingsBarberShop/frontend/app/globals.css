@@ -293,6 +293,25 @@ p {
   font-size: 0.85rem;
 }
 
+/* Modo demonstração: selo discreto logo abaixo do menu (rola junto com a página, não cobre nada depois) */
+.aviso-demo {
+  position: absolute;
+  left: 16px;
+  top: 84px;
+  z-index: 60;
+  max-width: min(420px, calc(100% - 32px));
+  margin: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  background: rgba(14, 21, 23, 0.88);
+  color: var(--osso-2);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  backdrop-filter: blur(6px);
+}
+.aviso-demo a { color: var(--latao-claro); text-decoration: underline; }
+
 /* ---------- Cabeçalho ---------- */
 
 .cabecalho {
