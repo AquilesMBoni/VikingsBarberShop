@@ -25,9 +25,9 @@ O visual se inspira em livros de RPG nórdico: runas do Futhark Antigo, nomes do
 
 > **Projeto de portfólio.** Nome da barbearia, endereço, telefone, WhatsApp e depoimentos são fictícios.
 
-<!-- Depois do deploy na Vercel, troque o comentário abaixo pelo link:
-<p align="center"><strong><a href="https://SEU-PROJETO.vercel.app">🔗 Ver demo online</a></strong> · painel em <code>/admin</code> (usuário <code>barbeiro</code>, senha <code>vikings123</code>)</p>
--->
+<p align="center"><strong><a href="https://vikings-barber-sooty.vercel.app">🔗 Ver demo online</a></strong> · <a href="https://vikings-barber-sooty.vercel.app/admin">painel do barbeiro</a> (usuário <code>barbeiro</code>, senha <code>vikings123</code>)</p>
+
+> A demo online roda em **modo demonstração**: o agendamento e o painel são simulados no navegador, sem gravar nada. Para a experiência completa (API Spring Boot, banco SQLite e Swagger), rode o projeto localmente.
 
 ## Sumário
 
@@ -201,7 +201,7 @@ Com `NEXT_PUBLIC_DEMO_MODE=true` no `.env.local`, o front funciona sozinho: as r
 1. Em [vercel.com/new](https://vercel.com/new), importe este repositório.
 2. Em **Root Directory**, escolha `VikingsBarberShop/frontend` (o framework Next.js é detectado sozinho).
 3. Em **Environment Variables**, adicione `NEXT_PUBLIC_DEMO_MODE` = `true`.
-4. Clique em **Deploy** e coloque o link gerado no topo deste README.
+4. Clique em **Deploy**. A demo atual está em https://vikings-barber-sooty.vercel.app.
 
 ### 4. Acesso ao painel
 
